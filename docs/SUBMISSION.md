@@ -71,9 +71,9 @@ wallet connection or transaction signing.
 
 ## Demo description
 
-Live demo: `<PASTE DEPLOYED DEMO URL>`
-Repo: `<PASTE PUBLIC GITHUB URL>`
-Video (≤3 min): `<PASTE YOUTUBE/LOOM/X URL>`
+Live demo: https://sizasafe-solana.vercel.app
+Repo: https://github.com/Ibnumaja789/Sizasafe_solana
+Video (≤3 min): https://x.com/mazaibnu/status/2132220347907035450
 
 Demo flow: open the app → trending Solana pools load live → click a
 long-tail pool (or paste a mint) → enter a planned size → verdict, impact
@@ -93,9 +93,9 @@ included.
 ## Submission checklist
 
 - [ ] Superteam Earn account created (human entrant) and listing opened
-- [ ] Public GitHub repo pushed (README, `.env.example`, screenshots visible)
-- [ ] Live demo deployed and URL pasted above (keyless mode is fine)
-- [ ] Demo video ≤ 3 minutes recorded and uploaded (YouTube/Loom/X)
+- [x] Public GitHub repo pushed (README, `.env.example`; screenshots not yet uploaded — optional)
+- [x] Live demo deployed and URL pasted above (keyless mode, verified 14 Dec 2026 ~04:05 WIB: `/api/health` ok)
+- [x] Demo video ≤ 3 minutes recorded and uploaded to X (@mazaibnu)
 - [ ] Track selected: Trading & Financial Markets
 - [ ] CoinGecko attribution visible in app + README (done in repo)
 - [ ] No API keys/secrets in repo or video (check `.env` is not committed)
